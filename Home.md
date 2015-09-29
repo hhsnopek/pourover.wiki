@@ -1,1 +1,1 @@
-![](https://files.slack.com/files-pri/T024GG01J-F0BEYAYH3/screen_shot_2015-09-29_at_00.44.04.png)
+![](https://www.anony.ws/image/D3i0)
